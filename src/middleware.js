@@ -3,3 +3,4 @@
 // Update on 2024-10-08 11:55:00: Refactor legacy code
 // Update on 2024-10-09 10:00:00: Refactor authentication logic
 // Update on 2024-10-09 17:16:00: Optimize image loading
+// Update on 2024-10-20 16:07:00: Add integration tests
