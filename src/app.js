@@ -2,3 +2,4 @@
 // Update on 2024-10-18 17:45:00: Add Docker configuration
 // Update on 2024-10-22 18:50:00: Fix authentication token expiration
 // Update on 2024-10-26 15:27:00: Add README documentation
+// Update on 2024-10-30 14:55:00: Add caching mechanism
