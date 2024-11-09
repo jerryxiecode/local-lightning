@@ -3,3 +3,4 @@
 // Update on 2024-10-05 14:17:00: Add user authentication module
 // Update on 2024-10-09 19:37:00: Update package.json
 // Update on 2024-10-26 12:10:00: Fix security vulnerability
+// Update on 2024-11-09 10:10:00: Fix null pointer exception
