@@ -4,3 +4,4 @@
 // Update on 2024-10-23 19:22:00: Add database indexes
 // Update on 2024-11-19 19:46:00: Update color scheme
 // Update on 2024-11-21 11:47:00: Update database schema
+// Update on 2024-11-21 16:57:00: Update UI components
