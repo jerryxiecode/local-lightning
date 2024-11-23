@@ -6,3 +6,4 @@
 // Update on 2024-11-04 13:05:00: Fix cross-browser compatibility issues
 // Update on 2024-11-08 15:19:00: Update form validation
 // Update on 2024-11-21 16:39:00: Add notification system
+// Update on 2024-11-23 19:54:00: Enhance code readability
