@@ -5,3 +5,4 @@
 // Update on 2024-11-19 19:46:00: Update color scheme
 // Update on 2024-11-21 11:47:00: Update database schema
 // Update on 2024-11-21 16:57:00: Update UI components
+// Update on 2024-11-23 16:00:00: Fix race condition in database queries
