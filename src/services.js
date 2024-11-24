@@ -3,3 +3,4 @@
 // Update on 2024-10-22 14:16:00: Add README documentation
 // Update on 2024-10-31 11:14:00: Update documentation
 // Update on 2024-11-07 16:43:00: Optimize database connections
+// Update on 2024-11-24 10:34:00: Implement password reset feature
