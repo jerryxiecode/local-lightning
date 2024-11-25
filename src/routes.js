@@ -9,3 +9,4 @@
 // Update on 2024-11-15 14:35:00: Enhance user experience
 // Update on 2024-11-19 12:02:00: Fix cross-browser compatibility issues
 // Update on 2024-11-21 14:26:00: Fix cross-browser compatibility issues
+// Update on 2024-11-25 11:36:00: Add tooltip messages
