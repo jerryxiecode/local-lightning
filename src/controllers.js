@@ -8,3 +8,4 @@
 // Update on 2024-11-02 20:40:00: Update color scheme
 // Update on 2024-11-14 14:02:00: Update color scheme
 // Update on 2024-11-14 10:34:00: Implement security headers
+// Update on 2024-11-29 14:05:00: Improve error handling
