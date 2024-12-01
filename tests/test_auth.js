@@ -9,3 +9,4 @@
 // Update on 2024-11-08 15:46:00: Add input sanitization
 // Update on 2024-11-16 11:25:00: Fix failing tests
 // Update on 2024-11-17 13:31:00: Enhance logging mechanism
+// Update on 2024-12-01 13:48:00: Refactor authentication logic
