@@ -4,3 +4,4 @@
 // Update on 2024-11-02 20:16:00: Refactor legacy code
 // Update on 2024-11-15 13:46:00: Add unit tests for authentication
 // Update on 2024-11-22 15:21:00: Update form validation
+// Update on 2024-12-04 18:15:00: Fix null pointer exception
