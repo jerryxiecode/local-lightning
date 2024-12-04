@@ -9,3 +9,4 @@
 // Update on 2024-11-24 14:20:00: Update UI components
 // Update on 2024-11-27 14:45:00: Add input sanitization
 // Update on 2024-11-27 14:34:00: Fix null pointer exception
+// Update on 2024-12-04 17:24:00: Optimize database connections
