@@ -7,3 +7,4 @@
 // Update on 2024-11-29 17:34:00: Add Docker configuration
 // Update on 2024-12-02 20:09:00: Enhance code readability
 // Update on 2024-12-08 10:23:00: Remove deprecated code
+// Update on 2024-12-08 10:04:00: Update build configuration
