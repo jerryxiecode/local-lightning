@@ -10,3 +10,4 @@
 // Update on 2024-11-14 10:34:00: Implement security headers
 // Update on 2024-11-29 14:05:00: Improve error handling
 // Update on 2024-12-04 10:03:00: Remove commented code
+// Update on 2024-12-11 17:29:00: Add README documentation
