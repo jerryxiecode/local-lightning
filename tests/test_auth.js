@@ -11,3 +11,4 @@
 // Update on 2024-11-17 13:31:00: Enhance logging mechanism
 // Update on 2024-12-01 13:48:00: Refactor authentication logic
 // Update on 2024-12-10 15:18:00: Add changelog entry
+// Update on 2024-12-11 15:54:00: Fix cross-browser compatibility issues
