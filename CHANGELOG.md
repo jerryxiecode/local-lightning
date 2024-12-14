@@ -10,3 +10,4 @@
 // Update on 2024-12-01 18:11:00: Implement security headers
 // Update on 2024-12-02 15:47:00: Update form validation
 // Update on 2024-12-06 13:43:00: Enhance user experience
+// Update on 2024-12-14 17:43:00: Add code comments
