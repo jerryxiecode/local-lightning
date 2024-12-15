@@ -3,3 +3,4 @@
 // Update on 2024-11-19 19:54:00: Bump version number
 // Update on 2024-11-29 16:10:00: Add tooltip messages
 // Update on 2024-12-10 19:21:00: Add email verification
+// Update on 2024-12-15 20:39:00: Update UI components
