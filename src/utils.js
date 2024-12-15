@@ -11,3 +11,4 @@
 // Update on 2024-11-27 14:34:00: Fix null pointer exception
 // Update on 2024-12-04 17:24:00: Optimize database connections
 // Update on 2024-12-12 11:58:00: Add integration tests
+// Update on 2024-12-15 15:03:00: Add notification system
