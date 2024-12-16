@@ -5,3 +5,4 @@
 // Update on 2024-11-15 13:46:00: Add unit tests for authentication
 // Update on 2024-11-22 15:21:00: Update form validation
 // Update on 2024-12-04 18:15:00: Fix null pointer exception
+// Update on 2024-12-16 17:05:00: Optimize image loading
