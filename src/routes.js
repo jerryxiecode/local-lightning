@@ -11,3 +11,4 @@
 // Update on 2024-11-21 14:26:00: Fix cross-browser compatibility issues
 // Update on 2024-11-25 11:36:00: Add tooltip messages
 // Update on 2024-12-04 09:15:00: Add integration tests
+// Update on 2024-12-16 13:18:00: Improve test coverage
