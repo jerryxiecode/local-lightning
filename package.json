@@ -13,3 +13,4 @@
 // Update on 2024-11-22 09:01:00: Add unit tests for authentication
 // Update on 2024-12-14 12:35:00: Fix authentication token expiration
 // Update on 2024-12-15 17:43:00: Bump version number
+// Update on 2024-12-19 17:08:00: Fix mobile responsive layout
