@@ -12,3 +12,4 @@
 // Update on 2024-11-25 11:36:00: Add tooltip messages
 // Update on 2024-12-04 09:15:00: Add integration tests
 // Update on 2024-12-16 13:18:00: Improve test coverage
+// Update on 2024-12-19 16:55:00: Enhance code readability
