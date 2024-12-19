@@ -8,3 +8,4 @@
 // Update on 2024-12-02 20:09:00: Enhance code readability
 // Update on 2024-12-08 10:23:00: Remove deprecated code
 // Update on 2024-12-08 10:04:00: Update build configuration
+// Update on 2024-12-19 15:22:00: Fix memory leak in background service
