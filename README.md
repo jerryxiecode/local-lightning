@@ -6,3 +6,4 @@
 // Update on 2024-11-17 18:11:00: Update security policies
 // Update on 2024-11-19 18:04:00: Enhance code readability
 // Update on 2024-12-18 11:06:00: Add Docker configuration
+// Update on 2024-12-20 09:47:00: Update security policies
