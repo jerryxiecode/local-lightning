@@ -5,3 +5,4 @@
 // Update on 2024-12-10 19:21:00: Add email verification
 // Update on 2024-12-15 20:39:00: Update UI components
 // Update on 2024-12-20 16:38:00: Improve API response time
+// Update on 2024-12-20 17:00:00: Fix null pointer exception
