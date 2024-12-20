@@ -6,3 +6,4 @@
 // Update on 2024-11-24 10:34:00: Implement password reset feature
 // Update on 2024-11-24 18:16:00: Update UI components
 // Update on 2024-12-02 18:14:00: Add loading animations
+// Update on 2024-12-20 19:28:00: Update database schema
