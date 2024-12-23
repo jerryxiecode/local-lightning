@@ -8,3 +8,4 @@
 // Update on 2024-11-21 16:39:00: Add notification system
 // Update on 2024-11-23 19:54:00: Enhance code readability
 // Update on 2024-12-10 17:07:00: Update form validation
+// Update on 2024-12-23 12:31:00: Add notification system
