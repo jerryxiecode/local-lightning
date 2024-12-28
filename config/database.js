@@ -17,3 +17,4 @@
 // Update on 2024-12-15 18:50:00: Update dependencies to latest versions
 // Update on 2024-12-18 18:55:00: Implement password reset feature
 // Update on 2024-12-28 19:39:00: Fix CSS styling issues
+// Update on 2024-12-28 14:02:00: Add caching mechanism
