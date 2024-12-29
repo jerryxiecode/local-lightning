@@ -7,3 +7,4 @@
 // Update on 2024-12-20 16:38:00: Improve API response time
 // Update on 2024-12-20 17:00:00: Fix null pointer exception
 // Update on 2024-12-20 14:42:00: Update configuration files
+// Update on 2024-12-29 16:48:00: Add integration tests
