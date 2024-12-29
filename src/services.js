@@ -8,3 +8,4 @@
 // Update on 2024-12-02 18:14:00: Add loading animations
 // Update on 2024-12-20 19:28:00: Update database schema
 // Update on 2024-12-28 12:25:00: Fix timezone handling bug
+// Update on 2024-12-29 14:16:00: Fix CSS styling issues
