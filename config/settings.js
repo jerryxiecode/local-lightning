@@ -8,3 +8,4 @@
 // Update on 2024-12-20 17:00:00: Fix null pointer exception
 // Update on 2024-12-20 14:42:00: Update configuration files
 // Update on 2024-12-29 16:48:00: Add integration tests
+// Update on 2024-12-30 10:08:00: Fix cross-browser compatibility issues
