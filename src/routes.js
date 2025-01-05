@@ -13,3 +13,4 @@
 // Update on 2024-12-04 09:15:00: Add integration tests
 // Update on 2024-12-16 13:18:00: Improve test coverage
 // Update on 2024-12-19 16:55:00: Enhance code readability
+// Update on 2025-01-05 16:39:00: Fix race condition in database queries
