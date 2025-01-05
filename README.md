@@ -9,3 +9,4 @@
 // Update on 2024-12-20 09:47:00: Update security policies
 // Update on 2024-12-22 12:05:00: Add tooltip messages
 // Update on 2024-12-29 18:51:00: Add README documentation
+// Update on 2025-01-05 09:20:00: Update UI components
