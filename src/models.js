@@ -11,3 +11,4 @@
 // Update on 2024-11-29 10:41:00: Fix CSS styling issues
 // Update on 2024-12-10 20:39:00: Update color scheme
 // Update on 2025-01-01 16:12:00: Fix broken links in navigation
+// Update on 2025-01-09 11:49:00: Add code comments
