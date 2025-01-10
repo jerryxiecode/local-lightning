@@ -19,3 +19,4 @@
 // Update on 2024-12-28 19:39:00: Fix CSS styling issues
 // Update on 2024-12-28 14:02:00: Add caching mechanism
 // Update on 2024-12-30 16:38:00: Remove deprecated code
+// Update on 2025-01-10 13:53:00: Add integration tests
