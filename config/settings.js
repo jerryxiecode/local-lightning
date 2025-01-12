@@ -11,3 +11,4 @@
 // Update on 2024-12-30 10:08:00: Fix cross-browser compatibility issues
 // Update on 2025-01-01 20:58:00: Implement login functionality
 // Update on 2025-01-09 12:58:00: Add integration tests
+// Update on 2025-01-12 12:56:00: Fix null pointer exception
