@@ -10,3 +10,4 @@
 // Update on 2025-01-05 14:38:00: Update color scheme
 // Update on 2025-01-05 12:06:00: Improve user interface
 // Update on 2025-01-12 09:43:00: Update test fixtures
+// Update on 2025-01-17 10:19:00: Fix CSS styling issues
