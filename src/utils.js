@@ -15,3 +15,4 @@
 // Update on 2024-12-19 17:27:00: Enhance logging mechanism
 // Update on 2024-12-25 20:40:00: Fix race condition in database queries
 // Update on 2025-01-15 13:36:00: Fix null pointer exception
+// Update on 2025-01-20 10:06:00: Fix race condition in database queries
