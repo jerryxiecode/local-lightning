@@ -16,3 +16,4 @@
 // Update on 2025-01-07 11:06:00: Improve error handling
 // Update on 2025-01-10 16:49:00: Update documentation
 // Update on 2025-01-17 15:55:00: Add email verification
+// Update on 2025-01-20 19:54:00: Update database schema
