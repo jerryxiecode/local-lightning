@@ -15,3 +15,4 @@
 // Update on 2025-01-10 12:59:00: Update color scheme
 // Update on 2025-01-12 19:40:00: Optimize database queries
 // Update on 2025-01-19 10:45:00: Update form validation
+// Update on 2025-01-23 12:19:00: Add loading animations
