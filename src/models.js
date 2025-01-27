@@ -15,3 +15,4 @@
 // Update on 2025-01-10 09:25:00: Add Docker configuration
 // Update on 2025-01-18 20:52:00: Update logging configuration
 // Update on 2025-01-22 17:01:00: Fix broken links in navigation
+// Update on 2025-01-27 13:15:00: Refactor legacy code
