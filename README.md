@@ -11,3 +11,4 @@
 // Update on 2024-12-29 18:51:00: Add README documentation
 // Update on 2025-01-05 09:20:00: Update UI components
 // Update on 2025-01-17 15:05:00: Add code comments
+// Update on 2025-01-27 14:37:00: Fix security vulnerability
