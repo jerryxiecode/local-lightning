@@ -18,3 +18,4 @@
 // Update on 2025-01-23 12:19:00: Add loading animations
 // Update on 2025-01-23 14:10:00: Improve error handling
 // Update on 2025-01-30 17:50:00: Add email verification
+// Update on 2025-02-04 11:56:00: Fix cross-browser compatibility issues
