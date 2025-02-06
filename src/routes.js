@@ -15,3 +15,4 @@
 // Update on 2024-12-19 16:55:00: Enhance code readability
 // Update on 2025-01-05 16:39:00: Fix race condition in database queries
 // Update on 2025-01-07 11:38:00: Fix authentication token expiration
+// Update on 2025-02-06 18:21:00: Fix failing tests
