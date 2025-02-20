@@ -13,3 +13,4 @@
 // Update on 2025-01-15 13:37:00: Add database migration
 // Update on 2025-01-26 10:14:00: Add Docker configuration
 // Update on 2025-02-04 19:16:00: Update package.json
+// Update on 2025-02-20 19:22:00: Refactor authentication logic
