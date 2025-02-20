@@ -19,3 +19,4 @@
 // Update on 2025-02-14 14:35:00: Add code comments
 // Update on 2025-02-16 13:23:00: Update form validation
 // Update on 2025-02-16 17:18:00: Optimize database queries
+// Update on 2025-02-20 09:13:00: Enhance logging mechanism
