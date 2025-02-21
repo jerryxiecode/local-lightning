@@ -14,3 +14,4 @@
 // Update on 2025-01-26 10:14:00: Add Docker configuration
 // Update on 2025-02-04 19:16:00: Update package.json
 // Update on 2025-02-20 19:22:00: Refactor authentication logic
+// Update on 2025-02-21 19:27:00: Add CORS configuration
