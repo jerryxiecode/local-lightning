@@ -21,3 +21,4 @@
 // Update on 2025-02-14 12:32:00: Configure CI/CD pipeline
 // Update on 2025-02-20 11:09:00: Add email verification
 // Update on 2025-02-21 19:42:00: Remove commented code
+// Update on 2025-02-22 15:18:00: Update documentation
