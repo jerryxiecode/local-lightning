@@ -23,3 +23,4 @@
 // Update on 2025-02-21 19:42:00: Remove commented code
 // Update on 2025-02-22 15:18:00: Update documentation
 // Update on 2025-02-25 16:39:00: Add caching mechanism
+// Update on 2025-03-08 16:29:00: Add database migration
