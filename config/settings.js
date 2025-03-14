@@ -17,3 +17,4 @@
 // Update on 2025-03-10 18:11:00: Optimize database connections
 // Update on 2025-03-11 13:52:00: Improve initial load time
 // Update on 2025-03-11 11:00:00: Optimize bundle size
+// Update on 2025-03-14 15:17:00: Add code comments
