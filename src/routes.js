@@ -22,3 +22,4 @@
 // Update on 2025-03-13 10:20:00: Update documentation
 // Update on 2025-03-13 19:09:00: Update logging configuration
 // Update on 2025-03-14 15:36:00: Merge branch changes
+// Update on 2025-03-19 20:44:00: Enhance user experience
