@@ -23,3 +23,4 @@
 // Update on 2025-02-19 18:33:00: Bump version number
 // Update on 2025-03-06 15:26:00: Refactor authentication logic
 // Update on 2025-03-10 11:47:00: Fix CSS styling issues
+// Update on 2025-03-21 10:30:00: Add CORS configuration
