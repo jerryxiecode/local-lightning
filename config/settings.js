@@ -18,3 +18,4 @@
 // Update on 2025-03-11 13:52:00: Improve initial load time
 // Update on 2025-03-11 11:00:00: Optimize bundle size
 // Update on 2025-03-14 15:17:00: Add code comments
+// Update on 2025-03-25 20:06:00: Fix cross-browser compatibility issues
