@@ -31,3 +31,4 @@
 // Update on 2025-02-25 19:49:00: Bump version number
 // Update on 2025-03-19 14:29:00: Add CORS configuration
 // Update on 2025-03-21 13:04:00: Update database schema
+// Update on 2025-03-26 17:32:00: Add Docker configuration
