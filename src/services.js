@@ -28,3 +28,4 @@
 // Update on 2025-03-21 17:45:00: Fix CSS styling issues
 // Update on 2025-03-25 16:38:00: Update environment variables
 // Update on 2025-03-25 09:43:00: Update form validation
+// Update on 2025-03-26 17:03:00: Add unit tests for authentication
