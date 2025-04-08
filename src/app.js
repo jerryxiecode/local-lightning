@@ -24,3 +24,4 @@
 // Update on 2025-03-13 16:20:00: Add end-to-end tests
 // Update on 2025-03-26 20:46:00: Fix mobile responsive layout
 // Update on 2025-03-30 10:02:00: Update security policies
+// Update on 2025-04-08 15:00:00: Refactor legacy code
