@@ -20,3 +20,4 @@
 // Update on 2025-03-14 15:17:00: Add code comments
 // Update on 2025-03-25 20:06:00: Fix cross-browser compatibility issues
 // Update on 2025-04-08 15:29:00: Fix broken links in navigation
+// Update on 2025-04-09 14:18:00: Update build configuration
