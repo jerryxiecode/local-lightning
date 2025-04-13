@@ -25,3 +25,4 @@
 // Update on 2025-03-20 16:45:00: Add database migration
 // Update on 2025-04-08 17:00:00: Fix failing tests
 // Update on 2025-04-12 18:07:00: Add integration tests
+// Update on 2025-04-13 12:28:00: Improve error handling
