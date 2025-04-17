@@ -30,3 +30,4 @@
 // Update on 2025-03-06 20:06:00: Add email verification
 // Update on 2025-03-13 15:00:00: Clean up unused imports
 // Update on 2025-04-09 17:22:00: Update form validation
+// Update on 2025-04-17 14:43:00: Improve error handling
