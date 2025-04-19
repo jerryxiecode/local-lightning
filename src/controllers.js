@@ -26,3 +26,4 @@
 // Update on 2025-04-08 17:00:00: Fix failing tests
 // Update on 2025-04-12 18:07:00: Add integration tests
 // Update on 2025-04-13 12:28:00: Improve error handling
+// Update on 2025-04-19 13:35:00: Refactor legacy code
