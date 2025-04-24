@@ -26,3 +26,4 @@
 // Update on 2025-03-21 19:43:00: Fix data validation errors
 // Update on 2025-04-17 14:41:00: Enhance user experience
 // Update on 2025-04-18 19:03:00: Add end-to-end tests
+// Update on 2025-04-24 17:42:00: Fix null pointer exception
