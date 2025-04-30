@@ -23,3 +23,4 @@
 // Update on 2025-02-24 17:48:00: Update documentation
 // Update on 2025-03-25 09:32:00: Update UI components
 // Update on 2025-04-13 13:00:00: Optimize bundle size
+// Update on 2025-04-30 14:39:00: Add end-to-end tests
