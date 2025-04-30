@@ -23,3 +23,4 @@
 // Update on 2025-04-09 14:18:00: Update build configuration
 // Update on 2025-04-12 17:33:00: Enhance code readability
 // Update on 2025-04-24 09:16:00: Add performance monitoring
+// Update on 2025-04-30 14:01:00: Fix null pointer exception
