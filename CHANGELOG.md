@@ -28,3 +28,4 @@
 // Update on 2025-05-01 18:45:00: Add end-to-end tests
 // Update on 2025-05-08 17:33:00: Update documentation
 // Update on 2025-05-09 09:19:00: Fix null pointer exception
+// Update on 2025-05-12 11:51:00: Optimize database queries
