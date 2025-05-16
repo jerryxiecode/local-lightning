@@ -30,3 +30,4 @@
 // Update on 2025-04-20 09:02:00: Update color scheme
 // Update on 2025-05-03 17:24:00: Add email verification
 // Update on 2025-05-16 14:01:00: Add payment processing feature
+// Update on 2025-05-16 12:58:00: Fix cross-browser compatibility issues
