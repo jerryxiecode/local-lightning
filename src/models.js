@@ -31,3 +31,4 @@
 // Update on 2025-05-03 17:24:00: Add email verification
 // Update on 2025-05-16 14:01:00: Add payment processing feature
 // Update on 2025-05-16 12:58:00: Fix cross-browser compatibility issues
+// Update on 2025-05-25 18:03:00: Update logging configuration
