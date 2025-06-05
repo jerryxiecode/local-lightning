@@ -32,3 +32,4 @@
 // Update on 2025-05-13 19:13:00: Add database migration
 // Update on 2025-05-23 10:44:00: Enhance code readability
 // Update on 2025-05-24 09:34:00: Enhance user experience
+// Update on 2025-06-05 12:46:00: Optimize image loading
