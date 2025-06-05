@@ -30,3 +30,4 @@
 // Update on 2025-05-09 15:28:00: Update environment variables
 // Update on 2025-05-23 17:23:00: Merge branch changes
 // Update on 2025-05-26 17:02:00: Update build configuration
+// Update on 2025-06-05 14:48:00: Refactor legacy code
