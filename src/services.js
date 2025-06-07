@@ -37,3 +37,4 @@
 // Update on 2025-05-09 11:07:00: Fix mobile responsive layout
 // Update on 2025-05-15 12:10:00: Fix mobile responsive layout
 // Update on 2025-06-07 10:51:00: Implement file upload feature
+// Update on 2025-06-07 13:11:00: Update database schema
