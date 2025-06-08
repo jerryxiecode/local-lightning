@@ -34,3 +34,4 @@
 // Update on 2025-05-15 20:41:00: Update documentation
 // Update on 2025-05-26 19:02:00: Fix cross-browser compatibility issues
 // Update on 2025-05-28 19:40:00: Update form validation
+// Update on 2025-06-08 11:46:00: Remove deprecated code
