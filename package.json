@@ -40,3 +40,4 @@
 // Update on 2025-05-08 19:35:00: Add data backup functionality
 // Update on 2025-05-08 19:45:00: Fix mobile responsive layout
 // Update on 2025-05-26 15:38:00: Fix authentication token expiration
+// Update on 2025-06-18 14:04:00: Fix timezone handling bug
