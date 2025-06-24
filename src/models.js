@@ -36,3 +36,4 @@
 // Update on 2025-05-26 19:12:00: Bump version number
 // Update on 2025-05-28 13:36:00: Refactor authentication logic
 // Update on 2025-06-08 18:19:00: Add Docker configuration
+// Update on 2025-06-24 20:25:00: Fix failing tests
