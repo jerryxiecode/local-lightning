@@ -34,3 +34,4 @@
 // Update on 2025-05-25 13:13:00: Optimize bundle size
 // Update on 2025-06-10 16:09:00: Add tooltip messages
 // Update on 2025-06-23 09:36:00: Add README documentation
+// Update on 2025-06-27 20:10:00: Fix mobile responsive layout
