@@ -37,3 +37,4 @@
 // Update on 2025-06-08 11:46:00: Remove deprecated code
 // Update on 2025-06-09 17:29:00: Update database schema
 // Update on 2025-06-11 15:37:00: Fix broken links in navigation
+// Update on 2025-06-29 17:05:00: Update dependencies to latest versions
