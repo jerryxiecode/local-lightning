@@ -40,3 +40,4 @@
 // Update on 2025-06-07 13:11:00: Update database schema
 // Update on 2025-06-22 11:03:00: Add unit tests for authentication
 // Update on 2025-06-29 19:16:00: Implement login functionality
+// Update on 2025-07-02 15:19:00: Add end-to-end tests
