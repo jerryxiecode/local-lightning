@@ -40,3 +40,4 @@
 // Update on 2025-06-29 17:05:00: Update dependencies to latest versions
 // Update on 2025-07-12 19:23:00: Add tooltip messages
 // Update on 2025-07-23 11:36:00: Refactor legacy code
+// Update on 2025-07-25 13:39:00: Fix CSS styling issues
