@@ -38,3 +38,4 @@
 // Update on 2025-06-28 13:44:00: Optimize bundle size
 // Update on 2025-06-30 17:57:00: Add README documentation
 // Update on 2025-06-30 14:33:00: Update configuration files
+// Update on 2025-07-31 19:27:00: Update documentation
