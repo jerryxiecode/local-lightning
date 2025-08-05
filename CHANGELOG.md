@@ -39,3 +39,4 @@
 // Update on 2025-06-29 11:23:00: Update color scheme
 // Update on 2025-07-08 19:42:00: Fix timezone handling bug
 // Update on 2025-07-08 17:46:00: Add tooltip messages
+// Update on 2025-08-05 12:45:00: Clean up temporary files
