@@ -43,3 +43,4 @@
 // Update on 2025-08-01 13:22:00: Add Docker configuration
 // Update on 2025-08-05 17:30:00: Optimize database queries
 // Update on 2025-08-08 20:55:00: Update package.json
+// Update on 2025-08-12 19:55:00: Fix mobile responsive layout
