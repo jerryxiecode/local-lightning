@@ -47,3 +47,4 @@
 // Update on 2025-08-16 14:51:00: Clean up unused imports
 // Update on 2025-08-25 11:31:00: Fix mobile responsive layout
 // Update on 2025-08-31 09:29:00: Refactor legacy code
+// Update on 2025-08-31 15:56:00: Improve user interface
