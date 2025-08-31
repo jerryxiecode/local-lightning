@@ -47,3 +47,4 @@
 // Update on 2025-07-27 13:02:00: Bump version number
 // Update on 2025-08-13 14:05:00: Improve initial load time
 // Update on 2025-08-21 20:13:00: Add README documentation
+// Update on 2025-08-31 11:58:00: Fix security vulnerability
