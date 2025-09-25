@@ -44,3 +44,4 @@
 // Update on 2025-07-29 15:27:00: Update UI components
 // Update on 2025-08-01 17:38:00: Implement file upload feature
 // Update on 2025-09-02 17:30:00: Update dependencies to latest versions
+// Update on 2025-09-25 18:13:00: Fix null pointer exception
