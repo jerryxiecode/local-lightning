@@ -47,3 +47,4 @@
 // Update on 2025-09-03 18:04:00: Improve user interface
 // Update on 2025-09-19 20:24:00: Optimize image loading
 // Update on 2025-09-21 14:39:00: Update database schema
+// Update on 2025-09-26 20:27:00: Enhance code readability
