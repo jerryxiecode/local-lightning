@@ -55,3 +55,4 @@
 // Update on 2025-09-16 16:31:00: Update logging configuration
 // Update on 2025-09-20 20:40:00: Update logging configuration
 // Update on 2025-09-26 10:04:00: Fix race condition in database queries
+// Update on 2025-09-27 14:47:00: Fix broken links in navigation
